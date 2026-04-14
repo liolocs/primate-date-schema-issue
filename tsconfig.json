@@ -1,0 +1,54 @@
+{
+  "extends": "primate/tsconfig",
+  "compilerOptions": {
+    "baseUrl": "${configDir}",
+    "paths": {
+      "#config/*": [
+        "config/*"
+      ],
+      "#session": [
+        "config/session"
+      ],
+      "#i18n": [
+        "config/i18n"
+      ],
+      "#view/*": [
+        "views/*"
+      ],
+      "#component/*": [
+        "components/*"
+      ],
+      "#store/*": [
+        "stores/*"
+      ],
+      "#locale/*": [
+        "locales/*"
+      ],
+      "#static/*": [
+        "static/*"
+      ],
+      "#schema/*": [
+        "schemas/*"
+      ]
+    },
+    "plugins": [
+      {
+        "name": "@plsp/svelte"
+      }
+    ]
+  },
+  "include": [
+    "config",
+    "views",
+    "components",
+    "routes",
+    "stores",
+    "locales",
+    "static",
+    "test",
+    "schemas"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

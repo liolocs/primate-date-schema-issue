@@ -1,0 +1,20 @@
+{
+  "name": "primate-date",
+  "type": "module",
+  "scripts": {
+    "start": "bunx --bun primate",
+    "build": "bunx --bun primate build",
+    "serve": "bunx --bun primate serve",
+    "dev": "bun run start"
+  },
+  "dependencies": {
+    "@primate/postgresql": "^0.6.0",
+    "@primate/svelte": "^0.23.0",
+    "primate": "^0.37.0",
+    "svelte": "^5.55.3"
+  },
+  "devDependencies": {
+    "@plsp/svelte": "^0.1.0",
+    "typescript": "^6.0.2"
+  }
+}
